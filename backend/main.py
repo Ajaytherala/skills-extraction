@@ -103,6 +103,9 @@ async def startup_event():
             onet_metadata[name]["uuid"] = str(uuid.uuid5(uuid.NAMESPACE_DNS, name))
 
         logger.info(f"Loaded {len(onet_skills)} O*NET skills.")
+
+        with open("onet_metadata.json", "w") as f:
+            json.dump(onet_metadata, f, indent=4)
         
     except Exception as e:
         logger.error(f"Error loading O*NET skills: {e}")
@@ -130,6 +133,9 @@ async def startup_event():
         onet_index.add(skill_embeddings)
         
         logger.info(f"FAISS index created with {onet_index.ntotal} vectors.")
+        index_path = os.path.join(base_path, "onet_faiss.index")
+        faiss.write_index(onet_index, index_path)
+        logger.info(f"FAISS index saved to: {index_path}")
         
     except Exception as e:
         logger.error(f"Error creating FAISS index: {e}")
