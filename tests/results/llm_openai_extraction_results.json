@@ -1,0 +1,925 @@
+{
+  "per_case": [
+    {
+      "test_id": "TC001",
+      "input_text": "Developed RESTful APIs using Python and JavaScript, implemented Docker containers for microservices,...",
+      "latency_ms": 567.3599243164062,
+      "precision": 0.8571428571428571,
+      "recall": 1.0,
+      "f1": 0.923076923076923,
+      "true_positives": 6,
+      "false_positives": 1,
+      "false_negatives": 0,
+      "hallucination_rate": 0.14285714285714285,
+      "extracted_skills": [
+        "css",
+        "docker",
+        "restful apis",
+        "javascript",
+        "html",
+        "microservices",
+        "python"
+      ],
+      "expected_skills": [
+        "css",
+        "docker",
+        "javascript",
+        "html",
+        "microservices",
+        "python"
+      ],
+      "missing_skills": [],
+      "extra_skills": [
+        "restful apis"
+      ]
+    },
+    {
+      "test_id": "TC002",
+      "input_text": "Led cross-functional teams of 15 members, facilitated coordination meetings, resolved conflicts thro...",
+      "latency_ms": 315.63401222229004,
+      "precision": 1.0,
+      "recall": 0.6,
+      "f1": 0.7499999999999999,
+      "true_positives": 3,
+      "false_positives": 0,
+      "false_negatives": 2,
+      "hallucination_rate": 0.0,
+      "extracted_skills": [
+        "negotiation",
+        "active listening",
+        "project management"
+      ],
+      "expected_skills": [
+        "negotiation",
+        "active listening",
+        "project management",
+        "coordination",
+        "management of personnel resources"
+      ],
+      "missing_skills": [
+        "management of personnel resources",
+        "coordination"
+      ],
+      "extra_skills": []
+    },
+    {
+      "test_id": "TC003",
+      "input_text": "Performed complex problem solving to optimize supply chain operations, conducted systems analysis an...",
+      "latency_ms": 528.5229682922363,
+      "precision": 0.2,
+      "recall": 0.2,
+      "f1": 0.20000000000000004,
+      "true_positives": 1,
+      "false_positives": 4,
+      "false_negatives": 4,
+      "hallucination_rate": 0.8,
+      "extracted_skills": [
+        "supply chain optimization",
+        "kpi monitoring",
+        "problem solving",
+        "quality control",
+        "systems analysis"
+      ],
+      "expected_skills": [
+        "quality control analysis",
+        "complex problem solving",
+        "systems evaluation",
+        "monitoring kpis",
+        "systems analysis"
+      ],
+      "missing_skills": [
+        "quality control analysis",
+        "monitoring kpis",
+        "systems evaluation",
+        "complex problem solving"
+      ],
+      "extra_skills": [
+        "quality control",
+        "supply chain optimization",
+        "problem solving",
+        "kpi monitoring"
+      ]
+    },
+    {
+      "test_id": "TC004",
+      "input_text": "Built machine learning models using Python and R, performed statistical analysis with SPSS, created ...",
+      "latency_ms": 593.8570499420166,
+      "precision": 0.625,
+      "recall": 0.8333333333333334,
+      "f1": 0.7142857142857143,
+      "true_positives": 5,
+      "false_positives": 3,
+      "false_negatives": 1,
+      "hallucination_rate": 0.375,
+      "extracted_skills": [
+        "r",
+        "technical documentation",
+        "spss",
+        "tableau",
+        "machine learning",
+        "data visualization",
+        "statistical analysis",
+        "python"
+      ],
+      "expected_skills": [
+        "r",
+        "technical documentaion",
+        "tableau",
+        "machine learning",
+        "statistical analysis",
+        "python"
+      ],
+      "missing_skills": [
+        "technical documentaion"
+      ],
+      "extra_skills": [
+        "technical documentation",
+        "data visualization",
+        "spss"
+      ]
+    },
+    {
+      "test_id": "TC005",
+      "input_text": "Managed financial resources and departmental budgets, performed troubleshooting of Oracle ERP system...",
+      "latency_ms": 278.60212326049805,
+      "precision": 0.5,
+      "recall": 0.2,
+      "f1": 0.28571428571428575,
+      "true_positives": 1,
+      "false_positives": 1,
+      "false_negatives": 4,
+      "hallucination_rate": 0.5,
+      "extracted_skills": [
+        "oracle erp",
+        "microsoft excel"
+      ],
+      "expected_skills": [
+        "management of financial resources",
+        "microsoft excel",
+        "oracle",
+        "oracle erp systems",
+        "troubleshooting"
+      ],
+      "missing_skills": [
+        "oracle erp systems",
+        "management of financial resources",
+        "oracle",
+        "troubleshooting"
+      ],
+      "extra_skills": [
+        "oracle erp"
+      ]
+    },
+    {
+      "test_id": "TC006",
+      "input_text": "I'm raising a python snake in my backyard terrarium and using active learning techniques to train it...",
+      "latency_ms": 272.57394790649414,
+      "precision": 0.0,
+      "recall": 0,
+      "f1": 0,
+      "true_positives": 0,
+      "false_positives": 1,
+      "false_negatives": 0,
+      "hallucination_rate": 1.0,
+      "extracted_skills": [
+        "active learning techniques"
+      ],
+      "expected_skills": [],
+      "missing_skills": [],
+      "extra_skills": [
+        "active learning techniques"
+      ]
+    },
+    {
+      "test_id": "TC007",
+      "input_text": "The art installation at the downtown gallery required coordination with staff and critical thinking ...",
+      "latency_ms": 368.9718246459961,
+      "precision": 0.0,
+      "recall": 0,
+      "f1": 0,
+      "true_positives": 0,
+      "false_positives": 3,
+      "false_negatives": 0,
+      "hallucination_rate": 1.0,
+      "extracted_skills": [
+        "critical thinking",
+        "coordination",
+        "spatial arrangement"
+      ],
+      "expected_skills": [],
+      "missing_skills": [],
+      "extra_skills": [
+        "critical thinking",
+        "coordination",
+        "spatial arrangement"
+      ]
+    },
+    {
+      "test_id": "TC008",
+      "input_text": "I spent the weekend writing poetry for my creative writing class and practicing my speaking skills f...",
+      "latency_ms": 307.6319694519043,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "true_positives": 1,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "hallucination_rate": 0.0,
+      "extracted_skills": [],
+      "expected_skills": [],
+      "missing_skills": [],
+      "extra_skills": []
+    },
+    {
+      "test_id": "TC009",
+      "input_text": "The hospital's monitoring equipment displayed vital signs during the operation and control of the pa...",
+      "latency_ms": 257.74097442626953,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "true_positives": 1,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "hallucination_rate": 0.0,
+      "extracted_skills": [],
+      "expected_skills": [],
+      "missing_skills": [],
+      "extra_skills": []
+    },
+    {
+      "test_id": "TC010",
+      "input_text": "My science fair project studied social perceptiveness in teenagers and how judgment and decision mak...",
+      "latency_ms": 268.84913444519043,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "true_positives": 1,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "hallucination_rate": 0.0,
+      "extracted_skills": [],
+      "expected_skills": [],
+      "missing_skills": [],
+      "extra_skills": []
+    },
+    {
+      "test_id": "TC011",
+      "input_text": "Architected cloud infrastructure using Docker and Kubernetes, implemented CI/CD pipelines with Jenki...",
+      "latency_ms": 498.0788230895996,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "true_positives": 6,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "hallucination_rate": 0.0,
+      "extracted_skills": [
+        "mongodb",
+        "ci/cd",
+        "jenkins",
+        "docker",
+        "kubernetes",
+        "apache kafka"
+      ],
+      "expected_skills": [
+        "mongodb",
+        "ci/cd",
+        "jenkins",
+        "docker",
+        "kubernetes",
+        "apache kafka"
+      ],
+      "missing_skills": [],
+      "extra_skills": []
+    },
+    {
+      "test_id": "TC012",
+      "input_text": "Provided instruction to 50+ students weekly, demonstrated active learning strategies in curriculum d...",
+      "latency_ms": 358.17408561706543,
+      "precision": 0.75,
+      "recall": 0.75,
+      "f1": 0.75,
+      "true_positives": 3,
+      "false_positives": 1,
+      "false_negatives": 1,
+      "hallucination_rate": 0.25,
+      "extracted_skills": [
+        "classroom management",
+        "curriculum design",
+        "social perceptiveness",
+        "active learning strategies"
+      ],
+      "expected_skills": [
+        "instructing",
+        "classroom management",
+        "social perceptiveness",
+        "active learning strategies"
+      ],
+      "missing_skills": [
+        "instructing"
+      ],
+      "extra_skills": [
+        "curriculum design"
+      ]
+    },
+    {
+      "test_id": "TC013",
+      "input_text": "Utilized SAP ERP for enterprise resource planning, Oracle Database for data management, implemented ...",
+      "latency_ms": 1094.9208736419678,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "true_positives": 4,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "hallucination_rate": 0.0,
+      "extracted_skills": [
+        "salesforce crm",
+        "oracle database",
+        "tableau",
+        "sap erp"
+      ],
+      "expected_skills": [
+        "salesforce crm",
+        "oracle database",
+        "tableau",
+        "sap erp"
+      ],
+      "missing_skills": [],
+      "extra_skills": []
+    },
+    {
+      "test_id": "TC014",
+      "input_text": "Performed equipment maintenance and repair on industrial machinery, conducted operations analysis to...",
+      "latency_ms": 373.71063232421875,
+      "precision": 0.75,
+      "recall": 0.5,
+      "f1": 0.6,
+      "true_positives": 3,
+      "false_positives": 1,
+      "false_negatives": 3,
+      "hallucination_rate": 0.25,
+      "extracted_skills": [
+        "operations analysis",
+        "equipment maintenance",
+        "system installation",
+        "technology selection"
+      ],
+      "expected_skills": [
+        "technology design",
+        "repair",
+        "system installation",
+        "operations analysis",
+        "equipment maintenance",
+        "equipment selection"
+      ],
+      "missing_skills": [
+        "technology design",
+        "equipment selection",
+        "repair"
+      ],
+      "extra_skills": [
+        "technology selection"
+      ]
+    },
+    {
+      "test_id": "TC015",
+      "input_text": "Applied critical thinking to solve complex engineering challenges, used advanced mathematics for str...",
+      "latency_ms": 336.101770401001,
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1": 0.5,
+      "true_positives": 2,
+      "false_positives": 2,
+      "false_negatives": 2,
+      "hallucination_rate": 0.5,
+      "extracted_skills": [
+        "quality control",
+        "critical thinking",
+        "material selection",
+        "advanced mathematics"
+      ],
+      "expected_skills": [
+        "quality control analysis",
+        "critical thinking",
+        "advanced mathematics",
+        "science principles"
+      ],
+      "missing_skills": [
+        "quality control analysis",
+        "science principles"
+      ],
+      "extra_skills": [
+        "quality control",
+        "material selection"
+      ]
+    },
+    {
+      "test_id": "TC016",
+      "input_text": "Delivered persuasive presentations to C-level executives, demonstrated strong speaking proficiency i...",
+      "latency_ms": 426.8381595611572,
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1": 0.5,
+      "true_positives": 2,
+      "false_positives": 2,
+      "false_negatives": 2,
+      "hallucination_rate": 0.5,
+      "extracted_skills": [
+        "speaking proficiency",
+        "active listening",
+        "presentation skills",
+        "negotiation skills"
+      ],
+      "expected_skills": [
+        "persuasive presentations",
+        "active listening",
+        "speaking",
+        "negotiation skills"
+      ],
+      "missing_skills": [
+        "persuasive presentations",
+        "speaking"
+      ],
+      "extra_skills": [
+        "speaking proficiency",
+        "presentation skills"
+      ]
+    },
+    {
+      "test_id": "TC017",
+      "input_text": "Managed cloud infrastructure on Amazon Web Services, automated deployments using Ansible and Puppet,...",
+      "latency_ms": 439.0270709991455,
+      "precision": 0.8,
+      "recall": 1.0,
+      "f1": 0.888888888888889,
+      "true_positives": 4,
+      "false_positives": 1,
+      "false_negatives": 0,
+      "hallucination_rate": 0.2,
+      "extracted_skills": [
+        "ansible",
+        "amazon web services",
+        "firewall configurations",
+        "nagios",
+        "puppet"
+      ],
+      "expected_skills": [
+        "ansible",
+        "firewall configurations",
+        "amazon web services",
+        "puppet"
+      ],
+      "missing_skills": [],
+      "extra_skills": [
+        "nagios"
+      ]
+    },
+    {
+      "test_id": "TC018",
+      "input_text": "Designed user interfaces with Adobe Photoshop and Adobe Illustrator, developed frontend applications...",
+      "latency_ms": 543.4551239013672,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "true_positives": 6,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "hallucination_rate": 0.0,
+      "extracted_skills": [
+        "adobe illustrator",
+        "css",
+        "react",
+        "adobe photoshop",
+        "javascript",
+        "git"
+      ],
+      "expected_skills": [
+        "adobe illustrator",
+        "css",
+        "react",
+        "adobe photoshop",
+        "javascript",
+        "git"
+      ],
+      "missing_skills": [],
+      "extra_skills": []
+    },
+    {
+      "test_id": "TC019",
+      "input_text": "Analyzed large datasets using Python pandas and NumPy libraries, created interactive visualizations ...",
+      "latency_ms": 447.46899604797363,
+      "precision": 0.8571428571428571,
+      "recall": 1.0,
+      "f1": 0.923076923076923,
+      "true_positives": 6,
+      "false_positives": 1,
+      "false_negatives": 0,
+      "hallucination_rate": 0.14285714285714285,
+      "extracted_skills": [
+        "r",
+        "numpy",
+        "tableau",
+        "pandas",
+        "statistical modeling",
+        "apache spark",
+        "python"
+      ],
+      "expected_skills": [
+        "r",
+        "numpy",
+        "tableau",
+        "pandas",
+        "apache spark",
+        "python"
+      ],
+      "missing_skills": [],
+      "extra_skills": [
+        "statistical modeling"
+      ]
+    },
+    {
+      "test_id": "TC020",
+      "input_text": "Developed native mobile applications for Android using Java and Kotlin, built iOS apps with Swift an...",
+      "latency_ms": 499.65620040893555,
+      "precision": 1.0,
+      "recall": 0.8333333333333334,
+      "f1": 0.9090909090909091,
+      "true_positives": 5,
+      "false_positives": 0,
+      "false_negatives": 1,
+      "hallucination_rate": 0.0,
+      "extracted_skills": [
+        "objective c",
+        "swift",
+        "kotlin",
+        "java",
+        "git"
+      ],
+      "expected_skills": [
+        "objective c",
+        "swift",
+        "android",
+        "kotlin",
+        "java",
+        "git"
+      ],
+      "missing_skills": [
+        "android"
+      ],
+      "extra_skills": []
+    },
+    {
+      "test_id": "TC021",
+      "input_text": "Administered Linux servers running Red Hat Enterprise Linux, configured Apache HTTP Server and Nginx...",
+      "latency_ms": 559.851884841919,
+      "precision": 0.8571428571428571,
+      "recall": 0.75,
+      "f1": 0.7999999999999999,
+      "true_positives": 6,
+      "false_positives": 1,
+      "false_negatives": 2,
+      "hallucination_rate": 0.14285714285714285,
+      "extracted_skills": [
+        "bash shell scripting",
+        "postgresql",
+        "mysql",
+        "red hat enterprise linux",
+        "linux",
+        "nginx",
+        "apache http server"
+      ],
+      "expected_skills": [
+        "postgresql",
+        "mysql",
+        "bash",
+        "red hat enterprise linux",
+        "shell scripting",
+        "linux",
+        "nginx",
+        "apache http server"
+      ],
+      "missing_skills": [
+        "bash",
+        "shell scripting"
+      ],
+      "extra_skills": [
+        "bash shell scripting"
+      ]
+    },
+    {
+      "test_id": "TC022",
+      "input_text": "Conducted penetration testing using Kali Linux and Metasploit framework, implemented network securit...",
+      "latency_ms": 524.9302387237549,
+      "precision": 0.5714285714285714,
+      "recall": 0.6666666666666666,
+      "f1": 0.6153846153846153,
+      "true_positives": 4,
+      "false_positives": 3,
+      "false_negatives": 2,
+      "hallucination_rate": 0.42857142857142855,
+      "extracted_skills": [
+        "firewall software",
+        "network security",
+        "kali linux",
+        "nessus",
+        "metasploit",
+        "wireshark",
+        "vulnerability assessments"
+      ],
+      "expected_skills": [
+        "firewall software",
+        "nessus scanner",
+        "network security",
+        "kali linux",
+        "wireshark",
+        "metasploit framework"
+      ],
+      "missing_skills": [
+        "nessus scanner",
+        "metasploit framework"
+      ],
+      "extra_skills": [
+        "vulnerability assessments",
+        "metasploit",
+        "nessus"
+      ]
+    },
+    {
+      "test_id": "TC023",
+      "input_text": "Managed project schedules using Microsoft Project and Jira, facilitated Agile Scrum ceremonies, coor...",
+      "latency_ms": 357.87487030029297,
+      "precision": 0.6,
+      "recall": 0.6,
+      "f1": 0.6,
+      "true_positives": 3,
+      "false_positives": 2,
+      "false_negatives": 2,
+      "hallucination_rate": 0.4,
+      "extracted_skills": [
+        "jira",
+        "time management",
+        "scrum",
+        "microsoft project",
+        "agile"
+      ],
+      "expected_skills": [
+        "jira",
+        "time management",
+        "project management",
+        "microsoft project",
+        "agile scrum"
+      ],
+      "missing_skills": [
+        "project management",
+        "agile scrum"
+      ],
+      "extra_skills": [
+        "scrum",
+        "agile"
+      ]
+    },
+    {
+      "test_id": "TC024",
+      "input_text": "Built deep learning models with TensorFlow and PyTorch frameworks, processed natural language using ...",
+      "latency_ms": 488.05689811706543,
+      "precision": 0.5714285714285714,
+      "recall": 0.8,
+      "f1": 0.6666666666666666,
+      "true_positives": 4,
+      "false_positives": 3,
+      "false_negatives": 1,
+      "hallucination_rate": 0.42857142857142855,
+      "extracted_skills": [
+        "tensorflow",
+        "deep learning",
+        "docker",
+        "natural language processing",
+        "version control",
+        "pytorch",
+        "python nltk"
+      ],
+      "expected_skills": [
+        "tensorflow",
+        "docker",
+        "pytorch",
+        "python",
+        "python nltk"
+      ],
+      "missing_skills": [
+        "python"
+      ],
+      "extra_skills": [
+        "deep learning",
+        "natural language processing",
+        "version control"
+      ]
+    },
+    {
+      "test_id": "TC025",
+      "input_text": "Designed normalized database schemas, optimized complex SQL queries for Oracle and Microsoft SQL Ser...",
+      "latency_ms": 480.9103012084961,
+      "precision": 0.5714285714285714,
+      "recall": 0.6666666666666666,
+      "f1": 0.6153846153846153,
+      "true_positives": 4,
+      "false_positives": 3,
+      "false_negatives": 2,
+      "hallucination_rate": 0.42857142857142855,
+      "extracted_skills": [
+        "etl",
+        "database design",
+        "tableau",
+        "oracle",
+        "sql",
+        "informatica powercenter",
+        "microsoft sql server"
+      ],
+      "expected_skills": [
+        "tableau",
+        "sql queries",
+        "oracle",
+        "database schemas",
+        "informatica powercenter",
+        "microsoft sql server"
+      ],
+      "missing_skills": [
+        "sql queries",
+        "database schemas"
+      ],
+      "extra_skills": [
+        "database design",
+        "etl",
+        "sql"
+      ]
+    },
+    {
+      "test_id": "TC026",
+      "input_text": "Executed equipment selection for new manufacturing line, performed installation of robotic systems, ...",
+      "latency_ms": 458.3780765533447,
+      "precision": 0.3333333333333333,
+      "recall": 0.4,
+      "f1": 0.3636363636363636,
+      "true_positives": 2,
+      "false_positives": 4,
+      "false_negatives": 3,
+      "hallucination_rate": 0.6666666666666666,
+      "extracted_skills": [
+        "control systems",
+        "conveyor belt repair",
+        "robotic systems installation",
+        "operation monitoring",
+        "equipment selection",
+        "troubleshooting"
+      ],
+      "expected_skills": [
+        "troubleshooting",
+        "repair",
+        "installation",
+        "equipment selection",
+        "monitoring"
+      ],
+      "missing_skills": [
+        "repair",
+        "installation",
+        "monitoring"
+      ],
+      "extra_skills": [
+        "operation monitoring",
+        "control systems",
+        "conveyor belt repair",
+        "robotic systems installation"
+      ]
+    },
+    {
+      "test_id": "TC027",
+      "input_text": "Demonstrated service orientation in customer support role, applied social perceptiveness to understa...",
+      "latency_ms": 378.2837390899658,
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.888888888888889,
+      "true_positives": 4,
+      "false_positives": 0,
+      "false_negatives": 1,
+      "hallucination_rate": 0.0,
+      "extracted_skills": [
+        "social perceptiveness",
+        "effective speaking",
+        "active listening",
+        "service orientation"
+      ],
+      "expected_skills": [
+        "effective speaking",
+        "persuasion",
+        "active listening",
+        "social perceptiveness",
+        "service orientation"
+      ],
+      "missing_skills": [
+        "persuasion"
+      ],
+      "extra_skills": []
+    },
+    {
+      "test_id": "TC028",
+      "input_text": "Managed personnel resources across three departments, coordinated training programs, instructed new ...",
+      "latency_ms": 406.34703636169434,
+      "precision": 0.5,
+      "recall": 0.4,
+      "f1": 0.4444444444444445,
+      "true_positives": 2,
+      "false_positives": 2,
+      "false_negatives": 3,
+      "hallucination_rate": 0.5,
+      "extracted_skills": [
+        "time management",
+        "negotiation",
+        "training coordination",
+        "personnel management"
+      ],
+      "expected_skills": [
+        "negotiation",
+        "time management",
+        "project management",
+        "coordination",
+        "management of personnel resources"
+      ],
+      "missing_skills": [
+        "coordination",
+        "management of personnel resources",
+        "project management"
+      ],
+      "extra_skills": [
+        "training coordination",
+        "personnel management"
+      ]
+    },
+    {
+      "test_id": "TC029",
+      "input_text": "Performed systems evaluation of legacy infrastructure, conducted operations analysis to identify bot...",
+      "latency_ms": 446.85983657836914,
+      "precision": 0.6,
+      "recall": 1.0,
+      "f1": 0.7499999999999999,
+      "true_positives": 3,
+      "false_positives": 2,
+      "false_negatives": 0,
+      "hallucination_rate": 0.4,
+      "extracted_skills": [
+        "mathematics",
+        "throughput optimization",
+        "performance improvement",
+        "systems evaluation",
+        "operations analysis"
+      ],
+      "expected_skills": [
+        "systems evaluation",
+        "throughput optimization",
+        "operations analysis"
+      ],
+      "missing_skills": [],
+      "extra_skills": [
+        "mathematics",
+        "performance improvement"
+      ]
+    },
+    {
+      "test_id": "TC030",
+      "input_text": "The Python programming course covered reading comprehension of documentation, writing clean code, an...",
+      "latency_ms": 307.07788467407227,
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "f1": 0.4,
+      "true_positives": 1,
+      "false_positives": 2,
+      "false_negatives": 1,
+      "hallucination_rate": 0.6666666666666666,
+      "extracted_skills": [
+        "python",
+        "algorithms",
+        "active learning techniques"
+      ],
+      "expected_skills": [
+        "python",
+        "active learning"
+      ],
+      "missing_skills": [
+        "active learning"
+      ],
+      "extra_skills": [
+        "algorithms",
+        "active learning techniques"
+      ]
+    }
+  ],
+  "overall": {
+    "avg_precision": 0.6759126984126984,
+    "avg_recall": 0.6833333333333333,
+    "avg_f1": 0.6696179746179746,
+    "avg_latency_ms": 439.5248810450236,
+    "total_tests": 30,
+    "successful_tests": 28,
+    "false_positives": 1.4333333333333333,
+    "hallucination_rate": 0.3240873015873016
+  }
+}
